@@ -1,4 +1,5 @@
-- 👋 Hey all, I’m @Nathan-Larue, currently Software Engineer at [Alayacare](https://www.alayacare.com/) in the MedTech industry;
-- 🌱 I currently work in frontend development, working with technologies such as Angular (JS to 8) & VueJS;
-- 📍 I currently reside in Montreal, holy land of the Poutine;
-- 📫 You can reach me on [LinkedIn](https://www.linkedin.com/in/nathan-larue-44681416b/) or via my [email](mailto:nathanlarue12@gmail.com)
+- 👋 Hi, I'm Nathan Larue
+- 🛠️ Platform Lead Engineer at [Ledn](https://www.ledn.io)
+- 📍 Based in Montreal
+- 👨‍👩‍👧 Proud father and husband!
+- 📫 Reach me at [nathanlarue12@gmail.com](mailto:nathanlarue12@gmail.com)
